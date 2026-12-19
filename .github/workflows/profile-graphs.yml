@@ -1,0 +1,54 @@
+# Rebuild the custom contribution graph and snake animation shown in README.md.
+#
+# Both SVGs are published to the orphan `output` branch instead of `main`, so
+# scheduled refreshes never pollute commit history or inflate the profile's
+# contribution count.
+name: Profile graphs
+
+on:
+  schedule:
+    # 01:30 UTC daily (07:00 IST).
+    - cron: "30 1 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/build_contribution_graph.py"
+      - ".github/workflows/profile-graphs.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-graphs
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Build contribution graph SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p dist
+          python3 scripts/build_contribution_graph.py "${{ github.repository_owner }}" dist/contributions.svg
+
+      - name: Generate contribution snake SVG
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?color_snake=#00E5FF&color_dots=#101E36,#1E3A8A,#2563EB,#3882FF,#00E5FF
+
+      - name: Publish SVGs to output branch
+        run: |
+          cd dist
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -q -m "chore: refresh profile graphs"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" output

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="902" height="114" viewBox="0 0 902 114" role="img" aria-label="Highlights: 9+ shipped projects, 15+ certifications, 5 virtual internships, 2 campus communities">
+  <defs>
+    <linearGradient id="numGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#00E5FF"/>
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0D192E"/>
+      <stop offset="1" stop-color="#070E1B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1 -->
+  <rect x="2" y="2" width="206" height="110" rx="16" fill="url(#cardBg)" stroke="#3882FF" stroke-opacity="0.55" stroke-width="1.4"/>
+  <rect x="44" y="2" width="122" height="2.4" rx="1.2" fill="#00E5FF" fill-opacity="0.85"/>
+  <text x="105" y="54" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="38" font-weight="800" fill="url(#numGrad)">9+</text>
+  <text x="105" y="77" text-anchor="middle" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="13.5" font-weight="600" fill="#E8EDF5">shipped builds</text>
+  <text x="105" y="96" text-anchor="middle" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10.5" fill="#7A8BAA">AI · Drones · Full-Stack</text>
+
+  <!-- Card 2 -->
+  <rect x="233" y="2" width="206" height="110" rx="16" fill="url(#cardBg)" stroke="#3882FF" stroke-opacity="0.55" stroke-width="1.4"/>
+  <rect x="275" y="2" width="122" height="2.4" rx="1.2" fill="#3882FF" fill-opacity="0.95"/>
+  <text x="336" y="54" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="38" font-weight="800" fill="url(#numGrad)">15+</text>
+  <text x="336" y="77" text-anchor="middle" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="13.5" font-weight="600" fill="#E8EDF5">certifications</text>
+  <text x="336" y="96" text-anchor="middle" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10.5" fill="#7A8BAA">Microsoft · IBM · Oracle</text>
+
+  <!-- Card 3 -->
+  <rect x="464" y="2" width="206" height="110" rx="16" fill="url(#cardBg)" stroke="#3882FF" stroke-opacity="0.55" stroke-width="1.4"/>
+  <rect x="506" y="2" width="122" height="2.4" rx="1.2" fill="#7C3AED" fill-opacity="0.95"/>
+  <text x="567" y="54" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="38" font-weight="800" fill="url(#numGrad)">5</text>
+  <text x="567" y="77" text-anchor="middle" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="13.5" font-weight="600" fill="#E8EDF5">job simulations</text>
+  <text x="567" y="96" text-anchor="middle" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10.5" fill="#7A8BAA">Vista · J&amp;J · Tata · EY</text>
+
+  <!-- Card 4 -->
+  <rect x="695" y="2" width="205" height="110" rx="16" fill="url(#cardBg)" stroke="#3882FF" stroke-opacity="0.55" stroke-width="1.4"/>
+  <rect x="737" y="2" width="121" height="2.4" rx="1.2" fill="#00E5FF" fill-opacity="0.85"/>
+  <text x="797.5" y="54" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="38" font-weight="800" fill="url(#numGrad)">2</text>
+  <text x="797.5" y="77" text-anchor="middle" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="13.5" font-weight="600" fill="#E8EDF5">campus communities</text>
+  <text x="797.5" y="96" text-anchor="middle" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10.5" fill="#7A8BAA">GitHub &amp; Autonomous Sys.</text>
+</svg>
