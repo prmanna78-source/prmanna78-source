@@ -1,4 +1,4 @@
-# Rebuild the custom commit telemetry heatmap SVG published to the orphan
+# Rebuild custom commit telemetry and code-language share SVGs onto the orphan
 # `output` branch so daily refreshes never clutter `main` commit history.
 name: Profile graphs
 
@@ -26,19 +26,19 @@ jobs:
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
-      - name: Build commit telemetry SVG
+      - name: Build telemetry SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           mkdir -p dist
-          python3 scripts/build_contribution_graph.py "${{ github.repository_owner }}" dist/contributions.svg
+          python3 scripts/build_contribution_graph.py "${{ github.repository_owner }}" dist/contributions.svg dist/languages.svg
 
-      - name: Publish SVG to output branch
+      - name: Publish SVGs to output branch
         run: |
           cd dist
           git init -q -b output
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add .
-          git commit -q -m "chore: refresh commit telemetry"
+          git commit -q -m "chore: refresh profile telemetry"
           git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" output

@@ -1,14 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="446" height="146" viewBox="0 0 446 146" role="img" aria-label="REIGNITE Live Quiz — IEEE Computer Society GITAM">
-  <rect x="0.5" y="0.5" width="445" height="145" rx="6" fill="#101215" stroke="#2A2E35" stroke-width="1"/>
-  <rect x="0.5" y="0.5" width="445" height="2" rx="1" fill="#3FB950"/>
-  <text x="20" y="28" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10" font-weight="600" letter-spacing="1.2" fill="#8B919A">04 / LIVE EVENT</text>
-  <circle cx="378" cy="24" r="3" fill="#3FB950"/>
-  <text x="426" y="28" text-anchor="end" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10" font-weight="600" fill="#3FB950">LIVE  ↗</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="446" height="150" viewBox="0 0 446 150" role="img" aria-label="REIGNITE Live Quiz — IEEE Computer Society GITAM">
+  <style>@media (prefers-reduced-motion: reduce) { .pulse { animation: none; } }</style>
+  <defs>
+    <clipPath id="c4"><rect width="446" height="150" rx="6"/></clipPath>
+  </defs>
+  <g clip-path="url(#c4)">
+    <rect width="446" height="150" fill="#101215"/>
+    <rect width="446" height="2.5" fill="#3FB950"/>
 
-  <text x="20" y="56" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="22" font-weight="800" letter-spacing="-0.4" fill="#F2EFE9">REIGNITE Live Quiz</text>
-  <text x="20" y="79" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12.5" fill="#A0A6B0">Auditorium quiz platform for IEEE CS GITAM — phone</text>
-  <text x="20" y="96" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12.5" fill="#A0A6B0">PIN/QR join, live leaderboard, and Excel export.</text>
+    <!-- Subtle live leaderboard bars -->
+    <g transform="translate(342, 46)">
+      <rect x="0" y="30" width="16" height="18" rx="2" fill="#252932"/>
+      <rect x="22" y="16" width="16" height="32" rx="2" fill="#3FB950" fill-opacity="0.28" stroke="#3FB950" stroke-opacity="0.5"/>
+      <rect x="44" y="4" width="16" height="44" rx="2" fill="#3FB950" fill-opacity="0.42" stroke="#3FB950" stroke-opacity="0.7"/>
+      <rect x="66" y="22" width="16" height="26" rx="2" fill="#252932"/>
+      <line x1="-2" y1="48" x2="84" y2="48" stroke="#323741" stroke-width="1"/>
+    </g>
 
-  <line x1="20" y1="112" x2="426" y2="112" stroke="#22262D" stroke-width="1"/>
-  <text x="20" y="131" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10.5" fill="#7D838D">NEXT.JS 16 · REACT 19 · NEON POSTGRES · OGL</text>
+    <text x="20" y="29" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10" font-weight="600" letter-spacing="1.2" fill="#8B919A">04 / LIVE EVENT</text>
+    <circle class="pulse" cx="376" cy="25" r="3" fill="#3FB950">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="426" y="29" text-anchor="end" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10.2" font-weight="600" fill="#3FB950">LIVE  ↗</text>
+
+    <text x="20" y="59" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="22" font-weight="800" letter-spacing="-0.4" fill="#F2EFE9">REIGNITE Live Quiz</text>
+    <text x="20" y="82" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12.5" fill="#A0A6B0">Auditorium quiz app for IEEE CS GITAM — PIN</text>
+    <text x="20" y="99" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12.5" fill="#A0A6B0">or QR join, live rankings, and Excel export.</text>
+
+    <line x1="20" y1="116" x2="426" y2="116" stroke="#22262D" stroke-width="1"/>
+    <text x="20" y="135" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10.2" fill="#7D838D">NEXT.JS 16 · REACT 19 · NEON POSTGRES · OGL</text>
+  </g>
+  <rect x="0.5" y="0.5" width="445" height="149" rx="5.5" fill="none" stroke="#2A2E35" stroke-width="1"/>
 </svg>

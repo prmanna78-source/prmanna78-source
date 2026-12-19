@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="300" viewBox="0 0 920 300" role="img" aria-label="Field log and credentials ledger">
+  <defs>
+    <clipPath id="ld"><rect width="920" height="300" rx="6"/></clipPath>
+  </defs>
+  <g clip-path="url(#ld)">
+    <rect width="920" height="300" fill="#101215"/>
+    <!-- Header bar -->
+    <rect width="920" height="38" fill="#15181D"/>
+    <line x1="0" y1="38" x2="920" y2="38" stroke="#2A2E35" stroke-width="1"/>
+    <rect x="20" y="15" width="8" height="8" fill="#FF5C35"/>
+    <text x="36" y="23" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#F2EFE9">05 / FIELD LOG</text>
+    <text x="440" y="23" text-anchor="end" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="9.5" letter-spacing="1" fill="#6D737D">FORAGE SIMULATIONS</text>
+
+    <line x1="460" y1="0" x2="460" y2="300" stroke="#2A2E35" stroke-width="1"/>
+    <text x="482" y="23" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#F2EFE9">06 / CREDENTIALS</text>
+    <text x="898" y="23" text-anchor="end" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="9.5" letter-spacing="1" fill="#6D737D">EDUCATION · CERTS</text>
+
+    <!-- Left column rows: Field Log -->
+    <g font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif">
+      <!-- Row 1 -->
+      <text x="22" y="67" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10.5" fill="#FF5C35">01</text>
+      <text x="48" y="67" font-size="13.5" font-weight="700" fill="#F2EFE9">Tata Group (Tata iQ)</text>
+      <text x="438" y="67" text-anchor="end" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="9.5" fill="#7D838D">DATA ANALYTICS · 2026</text>
+      <text x="48" y="83" font-size="11.5" fill="#8B919A">GenAI EDA for delinquency risk &amp; ethical agentic strategy</text>
+      <line x1="22" y1="94" x2="438" y2="94" stroke="#1E2229" stroke-width="1"/>
+
+      <!-- Row 2 -->
+      <text x="22" y="117" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10.5" fill="#FF5C35">02</text>
+      <text x="48" y="117" font-size="13.5" font-weight="700" fill="#F2EFE9">EY</text>
+      <text x="438" y="117" text-anchor="end" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="9.5" fill="#7D838D">TECH RISK · 2026</text>
+      <text x="48" y="133" font-size="11.5" fill="#8B919A">IT risk assessment controls &amp; consulting workflow simulation</text>
+      <line x1="22" y1="144" x2="438" y2="144" stroke="#1E2229" stroke-width="1"/>
+
+      <!-- Row 3 -->
+      <text x="22" y="167" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10.5" fill="#FF5C35">03</text>
+      <text x="48" y="167" font-size="13.5" font-weight="700" fill="#F2EFE9">Vista Equity Partners</text>
+      <text x="438" y="167" text-anchor="end" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="9.5" fill="#7D838D">AI IN ACTION · 2025</text>
+      <text x="48" y="183" font-size="11.5" fill="#8B919A">Data reconciliation; 50%+ quality lift via structured prompting</text>
+      <line x1="22" y1="194" x2="438" y2="194" stroke="#1E2229" stroke-width="1"/>
+
+      <!-- Row 4 -->
+      <text x="22" y="217" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10.5" fill="#FF5C35">04</text>
+      <text x="48" y="217" font-size="13.5" font-weight="700" fill="#F2EFE9">Johnson &amp; Johnson</text>
+      <text x="438" y="217" text-anchor="end" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="9.5" fill="#7D838D">ROBOTICS · 2025</text>
+      <text x="48" y="233" font-size="11.5" fill="#8B919A">Surgical arm diagnostics in Python &amp; design proposals</text>
+      <line x1="22" y1="244" x2="438" y2="244" stroke="#1E2229" stroke-width="1"/>
+
+      <!-- Row 5 -->
+      <text x="22" y="267" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10.5" fill="#FF5C35">05</text>
+      <text x="48" y="267" font-size="13.5" font-weight="700" fill="#F2EFE9">Deloitte Australia</text>
+      <text x="438" y="267" text-anchor="end" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="9.5" fill="#7D838D">TECHNOLOGY · 2025</text>
+      <text x="48" y="283" font-size="11.5" fill="#8B919A">Dataset reconciliation, dashboards &amp; client proposals</text>
+    </g>
+
+    <!-- Right column rows: Education & Certifications -->
+    <g font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif">
+      <!-- Edu -->
+      <text x="482" y="67" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10.5" fill="#3FB950">ED</text>
+      <text x="510" y="67" font-size="13.5" font-weight="700" fill="#F2EFE9">GITAM University, Visakhapatnam</text>
+      <text x="898" y="67" text-anchor="end" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="9.5" fill="#7D838D">EXP. 2029</text>
+      <text x="510" y="83" font-size="11.5" fill="#8B919A">B.Tech Computer Science &amp; Engineering (AI &amp; ML)</text>
+      <line x1="482" y1="94" x2="898" y2="94" stroke="#1E2229" stroke-width="1"/>
+
+      <!-- Microsoft -->
+      <text x="482" y="117" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10.5" fill="#F2EFE9">MS</text>
+      <text x="510" y="117" font-size="13.5" font-weight="700" fill="#F2EFE9">Microsoft Certified</text>
+      <text x="898" y="117" text-anchor="end" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="9.5" fill="#7D838D">7 MODULES</text>
+      <text x="510" y="133" font-size="11.5" fill="#8B919A">Security Copilot (Agents &amp; Core) · GenAI · Azure Resources</text>
+      <line x1="482" y1="144" x2="898" y2="144" stroke="#1E2229" stroke-width="1"/>
+
+      <!-- Oracle -->
+      <text x="482" y="167" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10.5" fill="#F2EFE9">OR</text>
+      <text x="510" y="167" font-size="13.5" font-weight="700" fill="#F2EFE9">Oracle Certified</text>
+      <text x="898" y="167" text-anchor="end" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="9.5" fill="#7D838D">ASSOCIATE</text>
+      <text x="510" y="183" font-size="11.5" fill="#8B919A">Fusion AI Agent Studio — Foundation Associate (Rel 1)</text>
+      <line x1="482" y1="194" x2="898" y2="194" stroke="#1E2229" stroke-width="1"/>
+
+      <!-- IBM -->
+      <text x="482" y="217" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10.5" fill="#F2EFE9">IB</text>
+      <text x="510" y="217" font-size="13.5" font-weight="700" fill="#F2EFE9">IBM Certified</text>
+      <text x="898" y="217" text-anchor="end" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="9.5" fill="#7D838D">FOUNDATIONS</text>
+      <text x="510" y="233" font-size="11.5" fill="#8B919A">AI Fundamentals: Foundations for Understanding AI</text>
+      <line x1="482" y1="244" x2="898" y2="244" stroke="#1E2229" stroke-width="1"/>
+
+      <!-- Workshops -->
+      <text x="482" y="267" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10.5" fill="#8B919A">WK</text>
+      <text x="510" y="267" font-size="13.5" font-weight="700" fill="#F2EFE9">Workshops &amp; Community</text>
+      <text x="898" y="267" text-anchor="end" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="9.5" fill="#7D838D">2025</text>
+      <text x="510" y="283" font-size="11.5" fill="#8B919A">Quantum Computing (GITAM) · Google Gemini · GDG DevFest</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="919" height="299" rx="5.5" fill="none" stroke="#2A2E35" stroke-width="1"/>
+</svg>

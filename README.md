@@ -13,9 +13,9 @@
   <img src="./assets/bento.svg" alt="Mission brief, index metrics, and operating principles" width="100%" />
 </p>
 
-<img src="./assets/rule.svg" width="100%" alt="" />
-
-### SELECTED WORK
+<p align="center">
+  <img src="./assets/sec-work.svg" alt="04 / Selected Work" width="100%" />
+</p>
 
 <p align="center">
   <a href="https://github.com/prmanna78-source/VivaGrid"><img src="./assets/card-vivagrid.svg" alt="VivaGrid" width="49%" /></a>
@@ -28,6 +28,10 @@
 <p align="center">
   <a href="https://asteryx-visual-labs.vercel.app"><img src="./assets/card-electrolab.svg" alt="Astryx Visual Labs (live)" width="49%" /></a>
   <a href="https://github.com/prmanna78-source/ASTERYX-AI"><img src="./assets/card-asteryx-ai.svg" alt="ASTERYX AI" width="49%" /></a>
+</p>
+
+<p align="center">
+  <sub>Source for live builds: <a href="https://github.com/prmanna78-source/IEEE-website">REIGNITE repo</a> &nbsp;·&nbsp; <a href="https://github.com/prmanna78-source/ASTERYX-VISUAL-LABS">Astryx Visual Labs repo</a></sub>
 </p>
 
 <details>
@@ -50,40 +54,9 @@
   <img src="./assets/stack.svg" alt="Capability matrix: Languages, AI/Autonomous, Web/Systems, Data/Infra" width="100%" />
 </p>
 
-### FIELD LOG &amp; CREDENTIALS
-
-<table>
-  <tr>
-    <th align="left" width="50%">EXPERIENCE (FORAGE SIMULATIONS)</th>
-    <th align="left" width="50%">CERTIFICATIONS &amp; EDUCATION</th>
-  </tr>
-  <tr>
-    <td valign="top">
-      <b>Tata Group (Tata iQ)</b> · Data Analytics<br/>
-      <sub>GenAI EDA for delinquency risk &amp; ethical agentic strategy</sub><br/><br/>
-      <b>EY</b> · Technology Risk<br/>
-      <sub>IT risk controls &amp; consulting workflow simulation</sub><br/><br/>
-      <b>Vista Equity Partners</b> · AI in Action<br/>
-      <sub>Data reconciliation; 50%+ output quality lift via prompt design</sub><br/><br/>
-      <b>Johnson &amp; Johnson</b> · Robotics &amp; Controls<br/>
-      <sub>Surgical arm diagnostics in Python &amp; design proposals</sub><br/><br/>
-      <b>Deloitte Australia</b> · Technology<br/>
-      <sub>Dataset reconciliation, dashboards &amp; client proposals</sub>
-    </td>
-    <td valign="top">
-      <b>GITAM University, Visakhapatnam</b><br/>
-      <sub>B.Tech CSE (AI &amp; ML) · Expected 2029</sub><br/><br/>
-      <b>Microsoft Certified</b><br/>
-      <sub>Security Copilot (Agents &amp; Core) · GenAI &amp; Agents · Azure Resources</sub><br/><br/>
-      <b>Oracle Certified</b><br/>
-      <sub>Fusion AI Agent Studio — Foundation Associate (Rel 1)</sub><br/><br/>
-      <b>IBM Certified</b><br/>
-      <sub>AI Fundamentals: Foundations for Understanding AI</sub><br/><br/>
-      <b>Workshops &amp; Community</b><br/>
-      <sub>Quantum Computing (GITAM) · Google Gemini · GDG DevFest</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./assets/ledger.svg" alt="Field log (Forage simulations) and credentials (education and certifications)" width="100%" />
+</p>
 
 <img src="./assets/rule.svg" width="100%" alt="" />
 
@@ -92,9 +65,13 @@
 </p>
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/prmanna78-source/prmanna78-source/output/languages.svg" alt="Live code language share" width="100%" />
+</p>
+
+<p align="center">
   <img src="./assets/offscreen.svg" alt="Beyond code: music honors" width="100%" />
 </p>
 
 <p align="center">
-  <sub>AUTO-REFRESHED DAILY VIA GITHUB ACTIONS &nbsp;·&nbsp; <a href="mailto:umanna@student.gitam.edu">EMAIL</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/ujjwal-manna-8394b5373">LINKEDIN</a> &nbsp;·&nbsp; <a href="https://ujjwal-manna-portfolio.vercel.app">PORTFOLIO</a></sub>
+  <img src="./assets/footer.svg" alt="End of dossier" width="100%" />
 </p>

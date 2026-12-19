@@ -1,13 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="446" height="146" viewBox="0 0 446 146" role="img" aria-label="FlowCast 2.0 — Real-time commute decision assistant PWA">
-  <rect x="0.5" y="0.5" width="445" height="145" rx="6" fill="#101215" stroke="#2A2E35" stroke-width="1"/>
-  <rect x="0.5" y="0.5" width="445" height="2" rx="1" fill="#FF5C35"/>
-  <text x="20" y="28" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10" font-weight="600" letter-spacing="1.2" fill="#FF5C35">02 / MOBILITY</text>
-  <text x="426" y="28" text-anchor="end" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10" fill="#8B919A">22/22 TESTS  ↗</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="446" height="150" viewBox="0 0 446 150" role="img" aria-label="FlowCast 2.0 — Real-time commute decision assistant PWA">
+  <defs>
+    <clipPath id="c2"><rect width="446" height="150" rx="6"/></clipPath>
+  </defs>
+  <g clip-path="url(#c2)">
+    <rect width="446" height="150" fill="#101215"/>
+    <rect width="446" height="2.5" fill="#FF5C35"/>
 
-  <text x="20" y="56" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="22" font-weight="800" letter-spacing="-0.4" fill="#F2EFE9">FlowCast 2.0</text>
-  <text x="20" y="79" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12.5" fill="#A0A6B0">Commute decision PWA for Visakhapatnam built on a</text>
-  <text x="20" y="96" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12.5" fill="#A0A6B0">strict zero-synthetic live traffic &amp; weather policy.</text>
+    <!-- Subtle waypoint route schematic -->
+    <g transform="translate(338, 42)" fill="none">
+      <path d="M4 42 C18 42, 18 18, 38 18 C54 18, 56 32, 82 6" stroke="#FF5C35" stroke-opacity="0.5" stroke-width="1.6" stroke-dasharray="3 3"/>
+      <path d="M4 42 C24 46, 52 38, 82 6" stroke="#3D434D" stroke-width="1"/>
+      <circle cx="4" cy="42" r="3.5" fill="#F2EFE9" fill-opacity="0.8"/>
+      <circle cx="38" cy="18" r="2.8" fill="#101215" stroke="#FF5C35" stroke-width="1.4"/>
+      <circle cx="82" cy="6" r="4" fill="#FF5C35"/>
+    </g>
 
-  <line x1="20" y1="112" x2="426" y2="112" stroke="#22262D" stroke-width="1"/>
-  <text x="20" y="131" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10.5" fill="#7D838D">JAVA 21 · SPRING BOOT · MAPLIBRE · TOMTOM · PWA</text>
+    <text x="20" y="29" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10" font-weight="600" letter-spacing="1.2" fill="#FF5C35">02 / MOBILITY</text>
+    <text x="426" y="29" text-anchor="end" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10.2" fill="#8B919A">22/22 TESTS  ↗</text>
+
+    <text x="20" y="59" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="22" font-weight="800" letter-spacing="-0.4" fill="#F2EFE9">FlowCast 2.0</text>
+    <text x="20" y="82" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12.5" fill="#A0A6B0">Commute decision PWA for Visakhapatnam on a</text>
+    <text x="20" y="99" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12.5" fill="#A0A6B0">zero-synthetic live traffic &amp; weather policy.</text>
+
+    <line x1="20" y1="116" x2="426" y2="116" stroke="#22262D" stroke-width="1"/>
+    <text x="20" y="135" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10.2" fill="#7D838D">JAVA 21 · SPRING BOOT · MAPLIBRE · TOMTOM · PWA</text>
+  </g>
+  <rect x="0.5" y="0.5" width="445" height="149" rx="5.5" fill="none" stroke="#2A2E35" stroke-width="1"/>
 </svg>

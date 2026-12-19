@@ -1,14 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="446" height="146" viewBox="0 0 446 146" role="img" aria-label="Astryx Visual Labs — 3D virtual electrical circuit simulator">
-  <rect x="0.5" y="0.5" width="445" height="145" rx="6" fill="#101215" stroke="#2A2E35" stroke-width="1"/>
-  <rect x="0.5" y="0.5" width="445" height="2" rx="1" fill="#3FB950"/>
-  <text x="20" y="28" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10" font-weight="600" letter-spacing="1.2" fill="#8B919A">05 / 3D SIMULATOR</text>
-  <circle cx="378" cy="24" r="3" fill="#3FB950"/>
-  <text x="426" y="28" text-anchor="end" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10" font-weight="600" fill="#3FB950">LIVE  ↗</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="446" height="150" viewBox="0 0 446 150" role="img" aria-label="Astryx Visual Labs — 3D virtual electrical circuit simulator">
+  <defs>
+    <clipPath id="c5"><rect width="446" height="150" rx="6"/></clipPath>
+  </defs>
+  <g clip-path="url(#c5)">
+    <rect width="446" height="150" fill="#101215"/>
+    <rect width="446" height="2.5" fill="#3FB950"/>
 
-  <text x="20" y="56" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="22" font-weight="800" letter-spacing="-0.4" fill="#F2EFE9">Astryx Visual Labs</text>
-  <text x="20" y="79" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12.5" fill="#A0A6B0">Browser-based 3D electrical circuit lab (ElectroLab)</text>
-  <text x="20" y="96" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12.5" fill="#A0A6B0">with real-time physics, wiring, and live charts.</text>
+    <!-- Subtle isometric 3D wireframe cube -->
+    <g transform="translate(384, 68)" fill="none" stroke="#3FB950" stroke-opacity="0.45" stroke-width="1.2">
+      <polygon points="0,-24 22,-12 22,12 0,24 -22,12 -22,-12"/>
+      <polyline points="-22,-12 0,0 22,-12"/>
+      <line x1="0" y1="0" x2="0" y2="24"/>
+      <circle cx="0" cy="0" r="2.2" fill="#3FB950" fill-opacity="0.9" stroke="none"/>
+    </g>
 
-  <line x1="20" y1="112" x2="426" y2="112" stroke="#22262D" stroke-width="1"/>
-  <text x="20" y="131" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10.5" fill="#7D838D">REACT 19 · THREE.JS · R3F · CHART.JS · VITE</text>
+    <text x="20" y="29" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10" font-weight="600" letter-spacing="1.2" fill="#8B919A">05 / 3D SIMULATOR</text>
+    <circle cx="376" cy="25" r="3" fill="#3FB950">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="426" y="29" text-anchor="end" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10.2" font-weight="600" fill="#3FB950">LIVE  ↗</text>
+
+    <text x="20" y="59" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="22" font-weight="800" letter-spacing="-0.4" fill="#F2EFE9">Astryx Visual Labs</text>
+    <text x="20" y="82" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12.5" fill="#A0A6B0">Browser 3D circuit simulator (ElectroLab)</text>
+    <text x="20" y="99" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12.5" fill="#A0A6B0">with real-time physics and live charts.</text>
+
+    <line x1="20" y1="116" x2="426" y2="116" stroke="#22262D" stroke-width="1"/>
+    <text x="20" y="135" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10.2" fill="#7D838D">REACT 19 · THREE.JS · R3F · CHART.JS · VITE</text>
+  </g>
+  <rect x="0.5" y="0.5" width="445" height="149" rx="5.5" fill="none" stroke="#2A2E35" stroke-width="1"/>
 </svg>
