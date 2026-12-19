@@ -1,8 +1,5 @@
-# Rebuild the custom contribution graph and snake animation shown in README.md.
-#
-# Both SVGs are published to the orphan `output` branch instead of `main`, so
-# scheduled refreshes never pollute commit history or inflate the profile's
-# contribution count.
+# Rebuild the custom commit telemetry heatmap SVG published to the orphan
+# `output` branch so daily refreshes never clutter `main` commit history.
 name: Profile graphs
 
 on:
@@ -29,26 +26,19 @@ jobs:
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
-      - name: Build contribution graph SVG
+      - name: Build commit telemetry SVG
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           mkdir -p dist
           python3 scripts/build_contribution_graph.py "${{ github.repository_owner }}" dist/contributions.svg
 
-      - name: Generate contribution snake SVG
-        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/snake.svg?color_snake=#00E5FF&color_dots=#101E36,#1E3A8A,#2563EB,#3882FF,#00E5FF
-
-      - name: Publish SVGs to output branch
+      - name: Publish SVG to output branch
         run: |
           cd dist
           git init -q -b output
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add .
-          git commit -q -m "chore: refresh profile graphs"
+          git commit -q -m "chore: refresh commit telemetry"
           git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" output

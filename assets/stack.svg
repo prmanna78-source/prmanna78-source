@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="196" viewBox="0 0 920 196" role="img" aria-label="Technical capability matrix">
+  <rect x="0.5" y="0.5" width="919" height="195" rx="6" fill="#101215" stroke="#2A2E35" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="919" height="34" rx="6" fill="#15181D"/>
+  <rect x="0.5" y="20" width="919" height="14.5" fill="#15181D"/>
+  <line x1="0" y1="35" x2="920" y2="35" stroke="#2A2E35" stroke-width="1"/>
+  <text x="22" y="22" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#F2EFE9">CAPABILITY MATRIX</text>
+  <text x="898" y="22" text-anchor="end" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10" letter-spacing="1" fill="#6D737D">LANGUAGES · AI/UAV · WEB · INFRA</text>
+
+  <!-- Vertical column dividers -->
+  <line x1="230" y1="35" x2="230" y2="196" stroke="#23272E" stroke-width="1"/>
+  <line x1="460" y1="35" x2="460" y2="196" stroke="#23272E" stroke-width="1"/>
+  <line x1="690" y1="35" x2="690" y2="196" stroke="#23272E" stroke-width="1"/>
+
+  <!-- Column 1: Languages -->
+  <text x="22" y="60" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10" letter-spacing="1.2" fill="#FF5C35">LANGUAGES</text>
+  <g font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#EAE6DE">
+    <text x="22" y="88">Python 3.13</text>
+    <text x="22" y="112">TypeScript / JS</text>
+    <text x="22" y="136">Java 21 LTS</text>
+    <text x="22" y="160">C / C++</text>
+    <text x="22" y="180" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10.5" font-weight="400" fill="#7D838D">SQL · HTML · CSS</text>
+  </g>
+
+  <!-- Column 2: AI & Robotics -->
+  <text x="252" y="60" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10" letter-spacing="1.2" fill="#FF5C35">AI · AUTONOMOUS</text>
+  <g font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#EAE6DE">
+    <text x="252" y="88">Ollama · Llama 3</text>
+    <text x="252" y="112">faster-whisper</text>
+    <text x="252" y="136">Google OR-Tools</text>
+    <text x="252" y="160">ArduPilot · DroneKit</text>
+    <text x="252" y="180" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10.5" font-weight="400" fill="#7D838D">ESP8266 · Arduino · MAVLink</text>
+  </g>
+
+  <!-- Column 3: Web & Backend -->
+  <text x="482" y="60" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10" letter-spacing="1.2" fill="#FF5C35">WEB · SYSTEMS</text>
+  <g font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#EAE6DE">
+    <text x="482" y="88">Next.js 16 · React 19</text>
+    <text x="482" y="112">FastAPI · WebSockets</text>
+    <text x="482" y="136">Spring Boot 3.4</text>
+    <text x="482" y="160">Three.js · R3F · OGL</text>
+    <text x="482" y="180" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10.5" font-weight="400" fill="#7D838D">Node.js · Express 5 · Vite</text>
+  </g>
+
+  <!-- Column 4: Data & Cloud -->
+  <text x="712" y="60" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10" letter-spacing="1.2" fill="#FF5C35">DATA · INFRA</text>
+  <g font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#EAE6DE">
+    <text x="712" y="88">PostgreSQL · Neon</text>
+    <text x="712" y="112">SQLAlchemy · Alembic</text>
+    <text x="712" y="136">Microsoft Azure</text>
+    <text x="712" y="160">GitHub Actions</text>
+    <text x="712" y="180" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10.5" font-weight="400" fill="#7D838D">Vercel · Linux · MapLibre</text>
+  </g>
+</svg>

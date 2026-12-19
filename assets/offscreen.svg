@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="72" viewBox="0 0 920 72" role="img" aria-label="Beyond code: music honors">
+  <defs>
+    <clipPath id="oc"><rect width="920" height="72" rx="6"/></clipPath>
+  </defs>
+  <g clip-path="url(#oc)">
+    <rect width="920" height="72" fill="#101215"/>
+    <rect width="5" height="72" fill="#FF5C35"/>
+    <text x="24" y="29" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10" font-weight="600" letter-spacing="1.4" fill="#FF5C35">OFF-SCREEN // MUSIC</text>
+    <text x="24" y="51" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#F2EFE9">Master's Degree in Musical Keyboard <tspan fill="#6D737D">·</tspan> National Chairman Award</text>
+    <line x1="590" y1="18" x2="590" y2="54" stroke="#23272E" stroke-width="1"/>
+    <text x="612" y="29" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10" font-weight="600" letter-spacing="1.4" fill="#8B919A">VOCAL RECOGNITION</text>
+    <text x="612" y="51" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#F2EFE9">Senior Diploma <tspan fill="#6D737D">·</tspan> 3rd State-Level Vocal</text>
+  </g>
+  <rect x="0.5" y="0.5" width="919" height="71" rx="5.5" fill="none" stroke="#2A2E35" stroke-width="1"/>
+</svg>

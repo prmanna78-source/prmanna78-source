@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="286" viewBox="0 0 920 286" role="img" aria-label="Ujjwal Manna — AI, Robotics and Full-Stack Engineer">
+  <style>
+    @media (prefers-reduced-motion: reduce) { .anim { display: none; } }
+  </style>
+  <defs>
+    <clipPath id="clip">
+      <rect width="920" height="286" rx="6"/>
+    </clipPath>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.8" fill="#2F343D"/>
+    </pattern>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF5C35" stop-opacity="0"/>
+      <stop offset="1" stop-color="#FF5C35" stop-opacity="0.28"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <!-- Matte carbon base -->
+    <rect width="920" height="286" fill="#0B0C0E"/>
+    <rect x="612" y="38" width="308" height="196" fill="url(#dots)" opacity="0.65"/>
+
+    <!-- Top meta bar -->
+    <rect width="920" height="38" fill="#111317"/>
+    <line x1="0" y1="38" x2="920" y2="38" stroke="#2A2E35" stroke-width="1"/>
+    <rect x="24" y="15" width="8" height="8" fill="#FF5C35"/>
+    <text x="40" y="23" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="11" font-weight="600" letter-spacing="1.4" fill="#F2EFE9">DOSSIER // 01</text>
+    <text x="190" y="23" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="11" letter-spacing="1" fill="#7D838D">17.7815°N  83.3775°E</text>
+    <text x="415" y="23" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="11" letter-spacing="1" fill="#7D838D">VISAKHAPATNAM, IN</text>
+
+    <!-- Status indicator -->
+    <circle cx="722" cy="19" r="3.8" fill="#3FB950">
+      <animate class="anim" attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="733" y="23" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="11" font-weight="600" letter-spacing="1" fill="#D2D6DC">OPEN TO INTERNSHIPS</text>
+
+    <!-- Left editorial poster typography -->
+    <text x="36" y="108" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="68" font-weight="800" letter-spacing="-2.5" fill="#F2EFE9">UJJWAL</text>
+    <text x="36" y="172" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="68" font-weight="800" letter-spacing="-2.5" fill="#F2EFE9">MANNA<tspan fill="#FF5C35">.</tspan></text>
+
+    <rect x="38" y="191" width="44" height="3" fill="#FF5C35"/>
+    <text x="94" y="197" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="13" letter-spacing="0.4" fill="#B6BCC6">Offline AI · Autonomous Drones · Full-Stack Systems</text>
+
+    <!-- Subtle vertical divider separating masthead and schematic -->
+    <line x1="612" y1="38" x2="612" y2="234" stroke="#2A2E35" stroke-width="1"/>
+
+    <!-- Right geometric aerospace / quadcopter crosshair schematic -->
+    <g transform="translate(766, 136)">
+      <!-- Registration corner brackets -->
+      <path d="M-112 -74 H-96 M-112 -74 V-58 M112 -74 H96 M112 -74 V-58 M-112 74 H-96 M-112 74 V58 M112 74 H96 M112 74 V58" fill="none" stroke="#3D434D" stroke-width="1.2"/>
+
+      <!-- Concentric reticle rings -->
+      <circle r="72" fill="none" stroke="#2A2E35" stroke-width="1"/>
+      <circle r="52" fill="none" stroke="#353B45" stroke-width="1" stroke-dasharray="3 4"/>
+      <circle r="30" fill="none" stroke="#2A2E35" stroke-width="1"/>
+
+      <!-- Crosshair axes -->
+      <line x1="-88" y1="0" x2="-10" y2="0" stroke="#3A404A" stroke-width="1"/>
+      <line x1="10" y1="0" x2="88" y2="0" stroke="#3A404A" stroke-width="1"/>
+      <line x1="0" y1="-82" x2="0" y2="-10" stroke="#3A404A" stroke-width="1"/>
+      <line x1="0" y1="10" x2="0" y2="82" stroke="#3A404A" stroke-width="1"/>
+
+      <!-- Rotating radar sweep sector -->
+      <g class="anim">
+        <path d="M0 0 L0 -72 A72 72 0 0 1 51 -51 Z" fill="url(#sweep)"/>
+        <line x1="0" y1="0" x2="0" y2="-72" stroke="#FF5C35" stroke-width="1.2" stroke-opacity="0.8"/>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9s" repeatCount="indefinite"/>
+      </g>
+
+      <!-- Minimalist quad-rotor wireframe -->
+      <g stroke="#F2EFE9" stroke-opacity="0.88" stroke-width="1.25" fill="none">
+        <line x1="-30" y1="-30" x2="30" y2="30"/>
+        <line x1="30" y1="-30" x2="-30" y2="30"/>
+        <circle cx="-32" cy="-32" r="10" stroke="#8B919A"/>
+        <circle cx="32" cy="-32" r="10" stroke="#8B919A"/>
+        <circle cx="-32" cy="32" r="10" stroke="#8B919A"/>
+        <circle cx="32" cy="32" r="10" stroke="#8B919A"/>
+        <rect x="-8" y="-8" width="16" height="16" rx="2" fill="#0B0C0E" stroke="#F2EFE9"/>
+      </g>
+      <circle r="3" fill="#FF5C35"/>
+
+      <!-- Corner telemetry labels -->
+      <text x="-108" y="-60" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="9" fill="#6D737D">SITL</text>
+      <text x="108" y="-60" text-anchor="end" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="9" fill="#FF5C35">ALT 12m</text>
+      <text x="-108" y="68" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="9" fill="#6D737D">AI/ML</text>
+      <text x="108" y="68" text-anchor="end" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="9" fill="#6D737D">MODE: AUTO</text>
+    </g>
+
+    <!-- Bottom architectural spec strip -->
+    <rect y="234" width="920" height="52" fill="#111317"/>
+    <line x1="0" y1="234" x2="920" y2="234" stroke="#2A2E35" stroke-width="1"/>
+    <line x1="316" y1="234" x2="316" y2="286" stroke="#2A2E35" stroke-width="1"/>
+    <line x1="612" y1="234" x2="612" y2="286" stroke="#2A2E35" stroke-width="1"/>
+
+    <g font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace">
+      <text x="24" y="253" font-size="9.5" letter-spacing="1.2" fill="#6D737D">PROGRAM</text>
+      <text x="24" y="271" font-size="12.5" font-weight="600" fill="#F2EFE9">B.Tech CSE · AI &amp; ML</text>
+
+      <text x="340" y="253" font-size="9.5" letter-spacing="1.2" fill="#6D737D">INSTITUTION</text>
+      <text x="340" y="271" font-size="12.5" font-weight="600" fill="#F2EFE9">GITAM University · '29</text>
+
+      <text x="636" y="253" font-size="9.5" letter-spacing="1.2" fill="#6D737D">COMMUNITIES</text>
+      <text x="636" y="271" font-size="12.5" font-weight="600" fill="#F2EFE9">GitHub GITAM · CAS</text>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="919" height="285" rx="5.5" fill="none" stroke="#2E323B" stroke-width="1"/>
+</svg>

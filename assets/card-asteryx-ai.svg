@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="446" height="146" viewBox="0 0 446 146" role="img" aria-label="ASTERYX AI — Offline Llama 3 local assistant">
+  <rect x="0.5" y="0.5" width="445" height="145" rx="6" fill="#101215" stroke="#2A2E35" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="445" height="2" rx="1" fill="#F2EFE9" fill-opacity="0.7"/>
+  <text x="20" y="28" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10" font-weight="600" letter-spacing="1.2" fill="#8B919A">06 / LOCAL LLM</text>
+  <text x="426" y="28" text-anchor="end" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="12" fill="#6D737D">↗</text>
+
+  <text x="20" y="56" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="22" font-weight="800" letter-spacing="-0.4" fill="#F2EFE9">ASTERYX AI</text>
+  <text x="20" y="79" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12.5" fill="#A0A6B0">Fully offline, privacy-first chat app running Llama 3</text>
+  <text x="20" y="96" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12.5" fill="#A0A6B0">locally via Ollama — auth, history, zero telemetry.</text>
+
+  <line x1="20" y1="112" x2="426" y2="112" stroke="#22262D" stroke-width="1"/>
+  <text x="20" y="131" font-family="'SF Mono','Fira Code',Menlo,Consolas,monospace" font-size="10.5" fill="#7D838D">NODE.JS · EXPRESS 5 · OLLAMA · LLAMA 3</text>
+</svg>
